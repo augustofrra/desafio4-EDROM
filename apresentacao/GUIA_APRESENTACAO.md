@@ -17,7 +17,7 @@ O sinal positivo de `bola_ang` representa a esquerda, conforme o enunciado.
 
 ## Combinação das leituras
 
-Quando ambos veem a bola, a solução usa uma média ponderada: 90% da estimativa de R1 e 10% da estimativa de R2. A análise exploratória do conjunto fornecido mostrou erro médio menor nas estimativas de R1 do que nas de R2. O peso favorece a leitura empiricamente mais estável, sem descartar completamente a segunda.
+Quando ambos veem a bola, a solução usa uma média ponderada: 90% da estimativa de R1 e 10% da estimativa de R2. A análise exploratória do conjunto fornecido mostrou MAE de 0,205 m e cobertura de 94,7% para R1, contra MAE de 0,572 m e cobertura de 67,9% para R2. O peso favorece a leitura empiricamente mais estável, sem descartar completamente a segunda.
 
 Se apenas um robô vê a bola, sua estimativa é usada. Se nenhum vê, `bola_x` e `bola_y` retornam `None`.
 
@@ -42,7 +42,7 @@ A avaliação oficial apresentou:
 - 6,0 trocas de papel por minuto;
 - erro médio de posição de 0,21 m, com estimativa em 97% do tempo.
 
-O ponto de partida do kit acertava 89,5% na escolha do robô mais perto, fazia 6,7 trocas por minuto e não estimava a posição da bola. A comparação é feita nos dados sintéticos fornecidos.
+O ponto de partida do kit acertava 89,5% na escolha do robô mais perto, fazia 6,7 trocas por minuto e não estimava a posição da bola. Sem histerese, a regra de proximidade estimada teve 97,6% de acerto e 17,3 trocas por minuto; a margem de 0,30 m reduziu as trocas para 6,0 por minuto e o acerto ficou em 98,3%. A comparação é feita nos dados sintéticos fornecidos.
 
 ## Limitações e decisões conscientes
 
